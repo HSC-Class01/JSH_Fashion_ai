@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4efe9">
+<title>JSH Fashion AI | Trend & Styling Agent</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+:root{--ink:#25231f;--muted:#817b73;--paper:#f7f4ef;--card:#fffefa;--line:#e9e3da;--accent:#b66d50;--soft:#f1e5dc;--green:#657b68}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Noto Sans KR',sans-serif}button,input,select{font:inherit}.shell{max-width:1180px;margin:auto;padding:28px 24px 64px}.top{display:flex;justify-content:space-between;align-items:center;padding:10px 0 25px;border-bottom:1px solid var(--line)}.brand{font-size:13px;font-weight:800;letter-spacing:2px}.brand span{color:var(--accent)}.date{font-size:12px;color:var(--muted)}.hero{padding:52px 0 38px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:end}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:700}.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.08;letter-spacing:-2.8px;margin:14px 0}.hero p{color:var(--muted);line-height:1.8;margin:0;max-width:600px;font-size:14px}.hero-note{background:#e9ded2;border-radius:18px;padding:23px 25px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}.hero-note small{color:#806c5b;letter-spacing:1.3px;font-size:10px;font-weight:700}.hero-note strong{font-family:Georgia,serif;font-size:24px;font-weight:400;line-height:1.25}.layout{display:grid;grid-template-columns:350px 1fr;gap:20px;align-items:start}.panel,.result{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:25px}.section-title{font-size:16px;font-weight:800;margin:0 0 5px}.sub{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 22px}.field{margin:17px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:8px}.field select,.field input{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px;color:var(--ink);outline:none}.field select:focus,.field input:focus{border-color:var(--accent)}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.analyze{width:100%;border:0;border-radius:11px;background:var(--ink);color:white;padding:15px;font-weight:700;cursor:pointer;margin-top:8px;transition:.2s}.analyze:hover{background:var(--accent);transform:translateY(-1px)}.result{min-height:590px}.result-head{display:flex;justify-content:space-between;gap:12px;align-items:start;padding-bottom:20px;border-bottom:1px solid var(--line)}.pill{font-size:10px;color:var(--green);background:#edf1eb;padding:7px 10px;border-radius:30px;font-weight:700}.result h2{font-size:23px;margin:7px 0}.result-head p{font-size:12px;color:var(--muted);margin:0}.score{font-size:34px;font-weight:700;color:var(--accent);white-space:nowrap}.score small{font-size:10px;color:var(--muted);display:block;text-align:right;font-weight:500}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.metric{background:#f8f5f0;border-radius:12px;padding:14px}.metric small{font-size:10px;color:var(--muted)}.metric strong{display:block;font-size:16px;margin-top:6px}.block-title{font-size:12px;font-weight:800;margin:23px 0 12px;letter-spacing:.4px}.swatches{display:flex;gap:10px;flex-wrap:wrap}.swatch{width:74px}.color{height:55px;border-radius:10px;border:1px solid #00000010}.swatch small{display:block;text-align:center;color:var(--muted);font-size:10px;margin-top:6px}.outfit{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.piece{background:#f8f5f0;border-radius:12px;padding:15px;min-height:110px}.piece .emoji{font-size:24px}.piece strong{display:block;font-size:12px;margin:9px 0 4px}.piece small{font-size:10px;color:var(--muted);line-height:1.5}.reason{background:#f5eee8;border-left:3px solid var(--accent);padding:14px 16px;border-radius:0 10px 10px 0;font-size:12px;line-height:1.8;color:#5f5148}.trend-list{display:grid;gap:12px}.trend-row{display:grid;grid-template-columns:95px 1fr 35px;gap:10px;align-items:center;font-size:11px}.bar{height:7px;border-radius:9px;background:#eee8e0;overflow:hidden}.bar i{height:100%;display:block;background:var(--accent);border-radius:9px}.trend-row b{text-align:right}.foot{font-size:10px;color:var(--muted);line-height:1.7;margin-top:24px;padding-top:15px;border-top:1px solid var(--line)}.hidden{display:none}.placeholder{display:grid;place-items:center;text-align:center;min-height:430px;color:var(--muted)}.placeholder .icon{font-size:42px;margin-bottom:12px}.placeholder strong{color:var(--ink);font-size:15px;margin-bottom:7px}.placeholder p{font-size:12px;line-height:1.7;max-width:300px}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:38px}.hero-note{min-height:120px}.layout{grid-template-columns:1fr}.result{min-height:0}.shell{padding:18px 15px 45px}}@media(max-width:480px){.panel,.result{padding:19px}.metrics{gap:6px}.metric{padding:11px}.outfit{gap:7px}.piece{padding:11px}.trend-row{grid-template-columns:78px 1fr 30px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top"><div class="brand">JSH <span>·</span> FASHION AI</div><div class="date">STYLE INTELLIGENCE / 2026</div></header>
+<section class="hero"><div><div class="eyebrow">AI FASHION TREND & STYLING AGENT</div><h1>Wear the next<br>chapter of style.</h1><p>계절과 기온, 패션 트렌드 신호를 함께 살펴보고 오늘의 분위기와 취향에 맞는 스타일을 제안합니다.</p></div><aside class="hero-note"><small>THE STYLE IDEA</small><strong>“나에게 어울리는 트렌드는<br>내 일상에서 시작된다.”</strong></aside></section>
+<main class="layout">
+<section class="panel"><h2 class="section-title">나의 스타일 설정</h2><p class="sub">조건을 선택하고 분석하기를 눌러보세요.</p>
+<div class="field"><label for="season">계절</label><select id="season"><option value="winter">겨울</option><option value="spring">봄</option><option value="summer">여름</option><option value="fall">가을</option></select></div>
+<div class="two"><div class="field"><label for="temp">현재 기온 (℃)</label><input id="temp" type="number" value="6" min="-20" max="45"></div><div class="field"><label for="occasion">착용 상황</label><select id="occasion"><option>데일리</option><option>데이트</option><option>학교·출근</option><option>모임·파티</option><option>여행</option></select></div></div>
+<div class="field"><label for="mood">선호하는 스타일</label><select id="mood"><option value="minimal">미니멀 & 베이직</option><option value="casual">캐주얼 & 스트릿</option><option value="romantic">로맨틱 & 페미닌</option><option value="classic">클래식 & 시크</option><option value="sporty">스포티 & 애슬레저</option></select></div>
+<div class="field"><label for="color">선호 컬러</label><select id="color"><option value="neutral">뉴트럴 톤</option><option value="warm">웜 톤</option><option value="cool">쿨 톤</option><option value="point">포인트 컬러</option></select></div>
+<div class="field"><label for="priority">오늘 가장 중요한 것</label><select id="priority"><option value="comfort">편안함</option><option value="trend">트렌디함</option><option value="balance">체형·실루엣 밸런스</option></select></div>
+<button class="analyze" id="run">내 스타일 분석하기 ↗</button>
+<p class="foot">※ 현재 버전은 프로젝트 시연용 트렌드 샘플과 규칙 기반 추천 로직을 사용합니다. 실제 실시간 패션 소비 데이터나 외부 생성형 AI API에 연결된 서비스는 아닙니다.</p>
+</section>
+<section class="result">
+<div id="empty" class="placeholder"><div><div class="icon">✳</div><strong>당신의 오늘을 분석할 준비가 되었어요.</strong><p>왼쪽에서 계절, 기온, 상황과 취향을 선택하면<br>맞춤 코디와 트렌드 리포트를 확인할 수 있어요.</p></div></div>
+<div id="output" class="hidden">
+<div class="result-head"><div><span class="pill">PERSONAL STYLE REPORT</span><h2 id="headline">오늘의 스타일 리포트</h2><p id="summary"></p></div><div class="score" id="score">92<small>STYLE MATCH</small></div></div>
+<div class="metrics"><div class="metric"><small>계절 적합도</small><strong id="weatherMetric">높음</strong></div><div class="metric"><small>스타일 매칭</small><strong id="styleMetric">92%</strong></div><div class="metric"><small>추천 레이어</small><strong id="layerMetric">3단</strong></div></div>
+<div class="block-title">TREND COLOR PALETTE · 추천 컬러</div><div class="swatches" id="swatches"></div>
+<div class="block-title">YOUR OUTFIT · 오늘의 코디</div><div class="outfit" id="outfit"></div>
+<div class="block-title">TREND SIGNALS · 트렌드 분석</div><div class="trend-list" id="trends"></div>
+<div class="block-title">AI STYLE INSIGHT · 추천 이유</div><div class="reason" id="reason"></div>
+<div class="foot">분석 결과는 선택한 조건과 프로젝트 내 예시 트렌드 데이터에 기반한 참고용 제안입니다. 개인의 체형, 실제 날씨, 재고 및 최신 판매량을 자동 확인하지 않습니다.</div>
+</div>
+</section>
+</main>
+</div>
+<script>
+const data={
+winter:{name:'겨울',trend:[['포근한 레이어드',92],['차분한 뉴트럴',88],['텍스처 믹스',81]],colors:{'크림': '#E9DDC9','초콜릿': '#604638','차콜': '#45464A','버건디':'#713B47'},pieces:{minimal:[['🧥','울 롱코트','깔끔한 직선 실루엣'],['🧶','니트 톱','크림 또는 차콜 컬러'],['👖','스트레이트 팬츠','보온성과 균형감']],casual:[['🧥','패딩 재킷','여유 있는 볼륨감'],['👕','스웨트셔츠','레이어드 이너'],['👖','와이드 데님','캐주얼한 실루엣']],romantic:[['🧥','퍼 트리밍 코트','부드러운 질감'],['🎀','니트 가디건','섬세한 디테일'],['👢','롱부츠 & 스커트','따뜻한 페미닌 무드']],classic:[['🧥','테일러드 코트','정돈된 어깨선'],['👔','터틀넥','단정한 이너'],['👖','핀턱 슬랙스','클래식한 비율']],sporty:[['🧥','퀼팅 아우터','가벼운 보온 레이어'],['👕','기능성 맨투맨','활동적인 이너'],['👟','조거 팬츠','편안한 움직임']]}},
+spring:{name:'봄',trend:[['가벼운 레이어드',91],['소프트 파스텔',87],['내추럴 텍스처',82]],colors:{'버터 옐로': '#E9D58B','세이지': '#A5AD91','아이보리':'#F0EBDD','라이트 데님':'#9DBBD0'},pieces:{}},
+summer:{name:'여름',trend:[['에어리 실루엣',93],['라이트 뉴트럴',89],['시어 텍스처',84]],colors:{'스카이 블루':'#A9C8D8','화이트':'#F5F3EB','라임':'#C8D58A','샌드':'#D6C3A7'},pieces:{}},
+fall:{name:'가을',trend:[['브라운 톤온톤',94],['레더 텍스처',88],['레트로 클래식',83]],colors:{'모카':'#92715E','올리브':'#777A54','토프':'#B3A18F','와인':'#743D4B'},pieces:{}}
+};
+const generic={
+spring:{minimal:[['🧥','라이트 트렌치','가벼운 면 소재'],['👕','코튼 셔츠','아이보리 톤'],['👖','스트레이트 데님','산뜻한 비율']],casual:[['🧥','바람막이','가벼운 아우터'],['👕','그래픽 티셔츠','캐주얼 포인트'],['👖','와이드 데님','편안한 핏']],romantic:[['🧥','크롭 가디건','부드러운 컬러'],['👗','플로럴 원피스','가벼운 소재'],['👞','메리제인 슈즈','여성스러운 마무리']],classic:[['🧥','싱글 재킷','단정한 실루엣'],['👔','셔츠','깔끔한 레이어'],['👖','핀턱 팬츠','균형 있는 비율']],sporty:[['🧥','라이트 집업','활동성 있는 소재'],['👕','베이직 티','흡습성 좋은 이너'],['👖','트랙 팬츠','스포티한 무드']]},
+summer:{minimal:[['👕','린넨 셔츠','통기성 좋은 소재'],['👖','버뮤다 팬츠','여유 있는 핏'],['👡','심플 샌들','가벼운 마무리']],casual:[['👕','오버핏 티셔츠','편안한 실루엣'],['🩳','카고 쇼츠','실용적인 디테일'],['👟','스니커즈','활동적인 포인트']],romantic:[['👚','시어 블라우스','가벼운 비침 소재'],['👗','슬립 원피스','유연한 실루엣'],['👡','스트랩 샌들','섬세한 마무리']],classic:[['👔','린넨 셋업','시원한 소재감'],['👕','슬리브리스 톱','단정한 이너'],['👖','와이드 슬랙스','깔끔한 라인']],sporty:[['👕','기능성 티셔츠','통기성 중심'],['🩳','러닝 쇼츠','가벼운 활동성'],['👟','러닝화','편안한 착화감']]},
+fall:{minimal:[['🧥','스웨이드 재킷','차분한 텍스처'],['🧶','라운드 니트','톤온톤 조합'],['👖','생지 데님','정돈된 실루엣']],casual:[['🧥','레더 블루종','캐주얼한 질감'],['👕','긴팔 티셔츠','레이어드 이너'],['👖','카펜터 팬츠','여유 있는 핏']],romantic:[['🧥','트위드 재킷','고급스러운 결'],['👚','리본 블라우스','부드러운 디테일'],['👗','미디 스커트','차분한 실루엣']],classic:[['🧥','울 재킷','클래식한 소재'],['👔','얇은 터틀넥','단정한 레이어'],['👖','스트레이트 슬랙스','균형 있는 라인']],sporty:[['🧥','하프 집업','편안한 보온성'],['👕','베이스 레이어','활동성 중심'],['👖','트랙 팬츠','스포티한 실루엣']]}
+};
+const moodNames={minimal:'미니멀',casual:'캐주얼',romantic:'로맨틱',classic:'클래식',sporty:'스포티'};
+function run(){
+ const season=document.querySelector('#season').value,temp=Number(document.querySelector('#temp').value),occasion=document.querySelector('#occasion').value,mood=document.querySelector('#mood').value,color=document.querySelector('#color').value,priority=document.querySelector('#priority').value;
+ const d=data[season];let score=88+(priority==='trend'?4:priority==='balance'?2:0)+(temp<0||temp>30?1:0);score=Math.min(98,score);
+ const colors=Object.entries(d.colors);let palette=colors;
+ if(color==='warm')palette=colors.filter((x,i)=>i%2===0);if(color==='cool')palette=colors.filter((x,i)=>i%2===1);if(color==='point')palette=colors.slice(-2);
+ let pieces=d.pieces[mood]||generic[season][mood];
+ if(temp>=25)pieces=pieces.map((p,i)=>i===0?['☀️','가벼운 여름 아우터','실내 냉방 대비용']:p);
+ if(temp<=0)pieces=pieces.map((p,i)=>i===0?['🧣','보온 아우터','체온 유지를 위한 핵심 아이템']:p);
+ document.querySelector('#empty').classList.add('hidden');document.querySelector('#output').classList.remove('hidden');
+ document.querySelector('#headline').textContent=d.name+' · '+moodNames[mood]+' 스타일';
+ document.querySelector('#summary').textContent=occasion+'에 어울리는 '+moodNames[mood]+' 무드 코디 제안';
+ document.querySelector('#score').innerHTML=score+'<small>STYLE MATCH</small>';
+ document.querySelector('#weatherMetric').textContent=temp<=0?'보온 우선':temp>=25?'통기성 우선':'적정';document.querySelector('#styleMetric').textContent=score+'%';document.querySelector('#layerMetric').textContent=temp<=5?'3단 이상':temp>=25?'1~2단':'2단';
+ document.querySelector('#swatches').innerHTML=palette.map(([n,c])=>'<div class="swatch"><div class="color" style="background:'+c+'"></div><small>'+n+'</small></div>').join('');
+ document.querySelector('#outfit').innerHTML=pieces.map(p=>'<div class="piece"><div class="emoji">'+p[0]+'</div><strong>'+p[1]+'</strong><small>'+p[2]+'</small></div>').join('');
+ document.querySelector('#trends').innerHTML=d.trend.map(([n,v])=>'<div class="trend-row"><span>'+n+'</span><div class="bar"><i style="width:'+v+'%"></i></div><b>'+v+'</b></div>').join('');
+ const pText=priority==='comfort'?'착용감과 활동성을':priority==='trend'?'트렌드 포인트를':'전체 실루엣의 균형을';
+ const tempText=temp<=0?'기온이 낮으므로 보온을 위한 이너와 아우터를 충분히 겹쳐 입는 것을 추천해요.':temp>=25?'기온이 높으므로 통기성이 좋은 소재와 가벼운 레이어를 중심으로 구성했어요.':'일교차에 대응할 수 있도록 벗고 입기 쉬운 레이어드 구성을 추천해요.';
+ document.querySelector('#reason').textContent='선택한 '+moodNames[mood]+' 취향과 '+occasion+' 상황을 반영해 '+pText+' 우선 고려했어요. '+tempText+' 추천 컬러는 코디 전체의 톤을 자연스럽게 연결하도록 구성했습니다.';
+}
+document.querySelector('#run').addEventListener('click',run);
+</script>
+</body></html>
